@@ -24,5 +24,3 @@ const cats = [
     breed: "Bonkatt",
   },
 ];
-
-cats.map((cat) => console.log(cat));
