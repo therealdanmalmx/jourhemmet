@@ -20,7 +20,7 @@ const cats = [
     name: "Lara",
     age: 12,
     description: "En gammal katt som bara vill sova.",
-    imageUrl: "/images/cat-1.jpg",
+    imageUrl: "/images/cat-3.jpg",
     breed: "Bonkatt",
   },
 ];
